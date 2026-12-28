@@ -1,0 +1,15 @@
+name: It works on my port
+description: Tell us about a port we have not tested
+body:
+  - type: input
+    id: port
+    attributes:
+      label: Which port and version?
+      placeholder: VIctory-Bogdy 2.5.0
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: Does everything work?
+      description: "The waves, the animations, the menu and the sound."

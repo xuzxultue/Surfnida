@@ -1,0 +1,60 @@
+# Turns a finished zip into a release, all by itself. The zip arrives on the branch "upload". This checks it, publishes it, downloads it
+# again to compare, and only then writes the new version into latest.txt, which is what the mod looks at in the game.
+name: Release
+on:
+  push:
+    branches: [upload]
+permissions:
+  contents: write
+concurrency: release
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults: { run: { shell: bash } }
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the zip
+        run: |
+          cd upload
+          [[ "$(cat version.txt)" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
+          want=2; if [ -e only-installer ]; then want=1; fi # (the mod, and the small installer that always gets the newest one; or only a newer installer for the version that is out)
+          [[ "$(ls *.zip | wc -l)" == "$want" ]]
+          [[ "$(head -n 1 installer.txt)" =~ ^[0-9]+$ ]]
+          [[ "$(wc -l < SHA256SUMS.txt)" == 2 ]]
+          for z in *.zip; do grep -q "  $z\$" SHA256SUMS.txt; done
+          sha256sum -c --ignore-missing SHA256SUMS.txt
+          for z in *.zip; do unzip -tq "$z"; done
+          if [ ! -e only-installer ]; then test -s notes.md; test -s title.txt; fi
+      - name: Publish
+        run: |
+          cd upload
+          if [ -e only-installer ]; then gh release upload "v$(cat version.txt)" *.zip --clobber; exit; fi
+          v="v$(cat version.txt)"
+          if gh release view "$v" > /dev/null 2>&1; then gh release upload "$v" *.zip --clobber; gh release edit "$v" --notes-file notes.md; exit; fi # (the same version again, minutes after it came out)
+          gh release create "v$(cat version.txt)" *.zip --target main --title "$(cat title.txt)" --notes-file notes.md --latest
+      - name: Download it again and compare
+        run: |
+          mkdir "$RUNNER_TEMP/again"
+          gh release download "v$(cat upload/version.txt)" --dir "$RUNNER_TEMP/again"
+          cp upload/SHA256SUMS.txt "$RUNNER_TEMP/again/"
+          cd "$RUNNER_TEMP/again" && sha256sum -c SHA256SUMS.txt
+      - name: Tell the mod in the game
+        run: |
+          v="$(cat upload/version.txt)"
+          cp upload/SHA256SUMS.txt "$RUNNER_TEMP/sums.txt"; cp upload/installer.txt "$RUNNER_TEMP/number.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch --depth 1 origin main
+          git checkout -f -B main FETCH_HEAD
+          echo "$v" > latest.txt
+          if [ -s must.txt ]; then cat must.txt >> latest.txt; fi # (versions older than this one are asked to update until they do)
+          cp "$RUNNER_TEMP/sums.txt" SHA256SUMS.txt # (the installer compares its download with this)
+          cp "$RUNNER_TEMP/number.txt" installer.txt # (installers with a lower number renew themselves)
+          git add -A
+          git commit -m "Newest version: $v"
+          git push origin main
+      - name: Tidy up
+        run: git push origin --delete upload

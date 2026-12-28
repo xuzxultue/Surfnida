@@ -1,0 +1,8 @@
+name: I have an idea
+description: Something you would like to see
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: { label: What is your idea? }
+    validations: { required: true }

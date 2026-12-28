@@ -1,0 +1,38 @@
+name: Something is wrong
+description: A bug, a glitch, or it does not start
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: In your own words. Drag a picture or a video in here if you have one, it helps a lot.
+      placeholder: I was riding a wave and ...
+    validations: { required: true }
+  - type: dropdown
+    id: port
+    attributes:
+      label: Which port do you play on?
+      options:
+        - VODKA
+        - larp-more-better
+        - Tequila
+        - DILIH-Stable
+        - Another one (say which above)
+  - type: dropdown
+    id: often
+    attributes:
+      label: How often does it happen?
+      options: [Every time, Sometimes, Only once]
+  - type: textarea
+    id: report
+    attributes:
+      label: The bug report file
+      description: Start Install.cmd and press "Report a bug". Open the text file on your desktop, copy everything and paste it here.
+      render: text
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: In the game under F3, Settings, Update notice.
+      placeholder: Beta 0.85
