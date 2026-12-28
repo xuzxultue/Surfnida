@@ -163,3 +163,5 @@ Have a look yourself: the scripts and the installer in the download are plain te
 Who and what helped: [CREDITS](CREDITS.md).
 
 <sub>A fan project. Not made by, connected to or approved by Rockstar Games or Take-Two Interactive. Single player only.</sub>
+
+<sub>ViceMods: VM-DJPYMG</sub>
