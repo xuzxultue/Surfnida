@@ -1,0 +1,18 @@
+# Posts the notes of a version in the Discord server by hand (new versions: release.yml does it by itself).
+name: Post in Discord
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "Version, for example 0.85", required: true }
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 .github/workflows/discord.py "$V"
+        env:
+          V: ${{ inputs.version }}
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}

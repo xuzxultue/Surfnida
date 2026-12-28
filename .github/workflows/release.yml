@@ -33,7 +33,7 @@ jobs:
           cd upload
           if [ -e only-installer ]; then gh release upload "v$(cat version.txt)" *.zip --clobber; exit; fi
           v="v$(cat version.txt)"
-          if gh release view "$v" > /dev/null 2>&1; then gh release upload "$v" *.zip --clobber; gh release edit "$v" --notes-file notes.md; exit; fi # (the same version again, minutes after it came out)
+          if gh release view "$v" > /dev/null 2>&1; then gh release upload "$v" *.zip --clobber; gh release edit "$v" --notes-file notes.md; exit; fi; echo "new=1" >> "$GITHUB_ENV" # (the same version again, minutes after it came out)
           gh release create "v$(cat version.txt)" *.zip --target main --title "$(cat title.txt)" --notes-file notes.md --latest
       - name: Download it again and compare
         run: |
@@ -56,5 +56,11 @@ jobs:
           git add -A
           git commit -m "Newest version: $v"
           git push origin main
+      - name: Tell the Discord server
+        if: env.new == '1'
+        continue-on-error: true
+        env:
+          DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+        run: python3 .github/workflows/discord.py "$(cat latest.txt | head -n 1)"
       - name: Tidy up
         run: git push origin --delete upload
