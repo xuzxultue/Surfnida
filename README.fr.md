@@ -1,6 +1,6 @@
 <h1 align="center"><img src="docs/icon.png" width="96" alt=""><br>Surfnida</h1>
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <b>Français</b> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
-<p align="center"><b>Du vrai surf pour GTA VI sur PC.</b><br>Fait par <b>xultue</b> (<b>xuzxultue</b> ici sur GitHub). Le seul dépôt officiel : <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Me suivre: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.85 · gratuit · un joueur</p>
+<p align="center"><b>Du vrai surf pour GTA VI sur PC.</b><br>Fait par <b>xultue</b> (<b>xuzxultue</b> ici sur GitHub). Le seul dépôt officiel : <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Me suivre: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.86 · gratuit · un joueur</p>
 
 [![Surfnida](docs/video.jpg)](https://www.youtube.com/watch?v=dYBGMFqhDuA)
 
@@ -10,7 +10,7 @@ Rame vers le large, attrape une vraie vague qui casse, mets-toi debout et surfe 
 
 > Dans le jeu, les menus du mod sont pour l'instant en anglais. Les noms des réglages sont donc écrits ici en anglais, comme tu les vois dans le jeu.
 
-**[⬇ Télécharger](https://github.com/xuzxultue/Surfnida/releases)** · **[▶ Vidéo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Signaler un bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)**
+**[⬇ Télécharger](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Vidéo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Signaler un bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## Ce que fait le mod
 
@@ -45,15 +45,15 @@ Fait pour tous les ports Windows qui utilisent VISE. Ça marche sur **VODKA, lar
 ## Installer
 
 1. Ferme le jeu et son launcher.
-2. **[Télécharge l'installateur](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** et décompresse-le en entier. Il est petit et prend toujours la version la plus récente.
-3. Lance **`Install.cmd`** et appuie sur **Install**.
+2. **[Télécharge l'installateur](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** et décompresse-le en entier. Il est petit et prend toujours la version la plus récente.
+3. Lance **`Surfnida`** et appuie sur **Install**.
 
 ![](docs/installer.png)
 
 > Windows peut afficher « Windows a protégé votre ordinateur », parce que c'est un petit mod gratuit sans signature payante. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**. Tout ce que fait l'installateur se lit dans le dossier `setup`.
 
-**Mettre à jour :** relance `Install.cmd`. Tes réglages et ton carnet restent.<br>
-**Désinstaller :** lance `Install.cmd` et appuie sur **Uninstall**. Tout redevient comme avant.
+**Mettre à jour :** relance `Surfnida`. Tes réglages et ton carnet restent.<br>
+**Désinstaller :** lance `Surfnida` et appuie sur **Uninstall**. Tout redevient comme avant.
 
 ## Comment surfer
 
@@ -72,7 +72,7 @@ Fait pour tous les ports Windows qui utilisent VISE. Ça marche sur **VODKA, lar
 
 ## Un bug ?
 
-Lance `Install.cmd` et appuie sur **Report a bug** : un petit fichier texte arrive sur ton bureau, sans ton nom Windows. Joins-le au **[formulaire](https://github.com/xuzxultue/Surfnida/issues/new/choose)**, avec une image ou une vidéo si tu en as une.
+Lance `Surfnida` et appuie sur **Report a bug** : un petit fichier texte arrive sur ton bureau, sans ton nom Windows. Joins-le au **[formulaire](https://github.com/xuzxultue/Surfnida/issues/new/choose)**, avec une image ou une vidéo si tu en as une.
 
 ## Partager et filmer
 

@@ -1,5 +1,24 @@
 # What is new
 
+## Beta 0.86
+
+**Added**
+- **The whole mod in 7 languages:** English, Español, Português (BR), Français, Deutsch, Русский, 简体中文. The first start asks which one, and **Language** in Settings changes it at any time. Menu, guide, hints and messages, all of it
+- **Your board in a pickup.** Walk up to a truck with your board and put it in. It stands against the cab, or lay it down with the tail over the tailgate, and drives along with you
+- **Your board on the roof.** The same on every car with a roof rack
+- Controls has its own part for this, **Surfboard on the car**, for keyboard and controller
+- You can't get into a car with the board under your arm any more: load it or put it down first
+
+**The Surfnida app**
+- **One download from now on: Surfnida.zip.** It installs the mod, updates it and renews itself, and it shows you what is new. Got the installer from Beta 0.85? Just start it, it turns into the new app
+- It clears switched-off old copies of the mod by itself, so no more "File conflict"
+
+**Being worked on**
+- Earbuds that keep playing while you surf, an idea from GitHub. I started on it, but it still needs work, so it is not in this version
+
+**Support**
+- I made a [Ko-fi](https://ko-fi.com/xultue) for anyone who wants to support the mod a little extra. Totally optional, thank you ❤️
+
 ## Beta 0.85
 
 **Riding**

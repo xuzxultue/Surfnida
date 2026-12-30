@@ -28,11 +28,11 @@ body:
     id: report
     attributes:
       label: The bug report file
-      description: Start Install.cmd and press "Report a bug". Open the text file on your desktop, copy everything and paste it here.
+      description: Start Surfnida and press "Report a bug". Open the text file on your desktop, copy everything and paste it here.
       render: text
   - type: input
     id: version
     attributes:
       label: Version
       description: In the game under F3, Settings, Update notice.
-      placeholder: Beta 0.85
+      placeholder: Beta 0.86

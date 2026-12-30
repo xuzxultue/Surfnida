@@ -20,21 +20,23 @@ jobs:
         run: |
           cd upload
           [[ "$(cat version.txt)" =~ ^[0-9]+\.[0-9]+(\.[0-9]+)?$ ]]
-          want=2; if [ -e only-installer ]; then want=1; fi # (the mod, and the small installer that always gets the newest one; or only a newer installer for the version that is out)
-          [[ "$(ls *.zip | wc -l)" == "$want" ]]
+          want=3; if [ -e only-installer ]; then want=2; fi # (Surfnida.zip, the same under its old name for the installers of 0.85, and the mod itself, mod-files-<version>.dat; or only a newer Surfnida.zip for the version that is out)
+          [[ "$(ls *.zip *.dat 2>/dev/null | wc -l)" == "$want" ]]
           [[ "$(head -n 1 installer.txt)" =~ ^[0-9]+$ ]]
-          [[ "$(wc -l < SHA256SUMS.txt)" == 2 ]]
-          for z in *.zip; do grep -q "  $z\$" SHA256SUMS.txt; done
+          [[ "$(wc -l < SHA256SUMS.txt)" == 3 ]]
+          shopt -s nullglob; for z in *.zip *.dat; do grep -q "  $z\$" SHA256SUMS.txt; done
           sha256sum -c --ignore-missing SHA256SUMS.txt
-          for z in *.zip; do unzip -tq "$z"; done
+          for z in *.zip *.dat; do unzip -tq "$z"; done
           if [ ! -e only-installer ]; then test -s notes.md; test -s title.txt; fi
       - name: Publish
         run: |
           cd upload
-          if [ -e only-installer ]; then gh release upload "v$(cat version.txt)" *.zip --clobber; exit; fi
+          shopt -s nullglob; files=() # (the words behind # are what the release page shows instead of the file's name)
+          for z in *.zip *.dat; do case "$z" in *-Installer.zip) files+=("$z#for the 0.85 installer only, not needed") ;; *.dat) files+=("$z#mod files, Surfnida gets these by itself") ;; *) files+=("$z") ;; esac; done
+          if [ -e only-installer ]; then gh release upload "v$(cat version.txt)" "${files[@]}" --clobber; exit; fi
           v="v$(cat version.txt)"
-          if gh release view "$v" > /dev/null 2>&1; then gh release upload "$v" *.zip --clobber; gh release edit "$v" --notes-file notes.md; exit; fi; echo "new=1" >> "$GITHUB_ENV" # (the same version again, minutes after it came out)
-          gh release create "v$(cat version.txt)" *.zip --target main --title "$(cat title.txt)" --notes-file notes.md --latest
+          if gh release view "$v" > /dev/null 2>&1; then gh release upload "$v" "${files[@]}" --clobber; gh release edit "$v" --notes-file notes.md; exit; fi; echo "new=1" >> "$GITHUB_ENV" # (the same version again, minutes after it came out)
+          gh release create "v$(cat version.txt)" "${files[@]}" --target main --title "$(cat title.txt)" --notes-file notes.md --latest
       - name: Download it again and compare
         run: |
           mkdir "$RUNNER_TEMP/again"

@@ -1,6 +1,6 @@
 <h1 align="center"><img src="docs/icon.png" width="96" alt=""><br>Surfnida</h1>
 <p align="center"><b>English</b> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
-<p align="center"><b>Real surfing for GTA VI on PC.</b><br>Made by <b>xultue</b> (<b>xuzxultue</b> here on GitHub). The only official repository is <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Follow me: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.85 · free · single player</p>
+<p align="center"><b>Real surfing for GTA VI on PC.</b><br>Made by <b>xultue</b> (<b>xuzxultue</b> here on GitHub). The only official repository is <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Follow me: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.86 · free · single player</p>
 
 [![Watch the video: Surfnida, real surfing in GTA VI](docs/video.jpg)](https://www.youtube.com/watch?v=dYBGMFqhDuA)
 
@@ -8,7 +8,7 @@ Paddle out, catch a real breaking wave, stand up and ride it all the way to the 
 
 > **This is a beta, so there may be bugs and glitches.** If something looks wrong, please [send it in](https://github.com/xuzxultue/Surfnida/issues/new/choose) so we can fix it. For faster updates and early features, join the [Discord](https://discord.gg/v3284CKweK).
 
-**[⬇ Download](https://github.com/xuzxultue/Surfnida/releases)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Report a bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · [How to surf](#how-to-surf)
+**[⬇ Download](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Report a bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)** · [How to surf](#how-to-surf)
 
 ## 🏄 Go surfing
 
@@ -81,17 +81,16 @@ VISE comes with its launcher there, but starts switched off. Do this once, befor
 ## Install
 
 1. Close the game and its launcher.
-2. **[Download the installer](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** and unpack all of it. It is small, and always gets the newest version from this page by itself.
-3. Start **`Install.cmd`**. It finds your port, VISE and your game files. More than one port? It asks which one.
+2. **[Download Surfnida](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** and unpack all of it. You only need it once: it always gets the newest version by itself.
+3. Start **`Surfnida`**. It finds your port, VISE and your game files. More than one port? It asks which one.
 4. Press **Install**. Now start the game and [go surfing](#-go-surfing).
 
 ![The installer](docs/installer.png)
 
 > Windows may say "Windows protected your PC" because this is a small free mod without a paid signature. Press **More info**, then **Run anyway**. You can read everything the installer does in the `setup` folder.
 
-**Update:** start `Install.cmd` again. It sees that there is a new version and gets it. Your settings and logbook stay.<br>
-**No internet on that PC?** Take the big zip from **[Releases](https://github.com/xuzxultue/Surfnida/releases)**, everything is in it.<br>
-**Take it out:** start `Install.cmd` and press **Uninstall**. Whatever was there before is put back.
+**Update:** start `Surfnida` again. It sees that there is a new version and gets it. Your settings and logbook stay.<br>
+**Take it out:** start `Surfnida` and press **Uninstall**. Whatever was there before is put back.
 
 ## How to surf
 
@@ -128,7 +127,7 @@ The menu has a page with pictures for every move.
 
 Yes please, that is what the beta is for.
 
-1. Start `Install.cmd` and press **Report a bug**. It saves a small text file on your desktop with your versions and the last lines of the log. Your Windows name is taken out.
+1. Start `Surfnida` and press **Report a bug**. It saves a small text file on your desktop with your versions and the last lines of the log. Your Windows name is taken out.
 2. The **[bug form](https://github.com/xuzxultue/Surfnida/issues/new/choose)** opens. Say what happened, and drag a picture or a video in if you have one.
 
 You need a free GitHub account for that. Ideas are welcome in the same place.

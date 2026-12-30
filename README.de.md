@@ -1,6 +1,6 @@
 <h1 align="center"><img src="docs/icon.png" width="96" alt=""><br>Surfnida</h1>
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.fr.md">Français</a> · <b>Deutsch</b> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
-<p align="center"><b>Richtiges Surfen für GTA VI auf dem PC.</b><br>Gemacht von <b>xultue</b> (<b>xuzxultue</b> hier auf GitHub). Das einzige offizielle Repository: <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Folge mir: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.85 · kostenlos · Einzelspieler</p>
+<p align="center"><b>Richtiges Surfen für GTA VI auf dem PC.</b><br>Gemacht von <b>xultue</b> (<b>xuzxultue</b> hier auf GitHub). Das einzige offizielle Repository: <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Folge mir: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.86 · kostenlos · Einzelspieler</p>
 
 [![Surfnida](docs/video.jpg)](https://www.youtube.com/watch?v=dYBGMFqhDuA)
 
@@ -10,7 +10,7 @@ Paddel raus, nimm eine echte brechende Welle, steh auf und reite sie bis zum Str
 
 > Die Menüs der Mod im Spiel sind im Moment auf Englisch. Die Namen der Einstellungen stehen deshalb auch hier auf Englisch, so wie du sie im Spiel siehst.
 
-**[⬇ Herunterladen](https://github.com/xuzxultue/Surfnida/releases)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Fehler melden](https://github.com/xuzxultue/Surfnida/issues/new/choose)**
+**[⬇ Herunterladen](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Fehler melden](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## Was die Mod kann
 
@@ -45,15 +45,15 @@ Gemacht für jeden Windows-Port mit VISE. Läuft auf **VODKA, larp-more-better, 
 ## Installieren
 
 1. Schließ das Spiel und seinen Launcher.
-2. **[Lade den Installer herunter](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** und entpack alles. Er ist klein und holt immer die neueste Version.
-3. Starte **`Install.cmd`** und drück auf **Install**.
+2. **[Lade den Installer herunter](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** und entpack alles. Er ist klein und holt immer die neueste Version.
+3. Starte **`Surfnida`** und drück auf **Install**.
 
 ![](docs/installer.png)
 
 > Windows sagt vielleicht „Der Computer wurde durch Windows geschützt“, weil das eine kleine kostenlose Mod ohne bezahlte Signatur ist. Klick auf **Weitere Informationen** und dann auf **Trotzdem ausführen**. Was der Installer macht, kannst du im Ordner `setup` nachlesen.
 
-**Aktualisieren:** `Install.cmd` noch einmal starten. Einstellungen und Logbuch bleiben.<br>
-**Entfernen:** `Install.cmd` starten und **Uninstall** drücken. Danach ist alles wie vorher.
+**Aktualisieren:** `Surfnida` noch einmal starten. Einstellungen und Logbuch bleiben.<br>
+**Entfernen:** `Surfnida` starten und **Uninstall** drücken. Danach ist alles wie vorher.
 
 ## So surfst du
 
@@ -72,7 +72,7 @@ Gemacht für jeden Windows-Port mit VISE. Läuft auf **VODKA, larp-more-better, 
 
 ## Fehler gefunden?
 
-Starte `Install.cmd` und drück **Report a bug**: Auf dem Desktop landet eine kleine Textdatei, ohne deinen Windows-Namen. Häng sie an das **[Formular](https://github.com/xuzxultue/Surfnida/issues/new/choose)**, gern mit Bild oder Video.
+Starte `Surfnida` und drück **Report a bug**: Auf dem Desktop landet eine kleine Textdatei, ohne deinen Windows-Namen. Häng sie an das **[Formular](https://github.com/xuzxultue/Surfnida/issues/new/choose)**, gern mit Bild oder Video.
 
 ## Teilen und filmen
 

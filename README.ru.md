@@ -1,6 +1,6 @@
 <h1 align="center"><img src="docs/icon.png" width="96" alt=""><br>Surfnida</h1>
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <b>Русский</b> · <a href="README.zh-CN.md">简体中文</a></p>
-<p align="center"><b>Настоящий сёрфинг для GTA VI на ПК.</b><br>Автор: <b>xultue</b> (здесь, на GitHub: <b>xuzxultue</b>). Единственный официальный репозиторий: <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Подписывайтесь: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.85 · бесплатно · одиночная игра</p>
+<p align="center"><b>Настоящий сёрфинг для GTA VI на ПК.</b><br>Автор: <b>xultue</b> (здесь, на GitHub: <b>xuzxultue</b>). Единственный официальный репозиторий: <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Подписывайтесь: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.86 · бесплатно · одиночная игра</p>
 
 [![Surfnida](docs/video.jpg)](https://www.youtube.com/watch?v=dYBGMFqhDuA)
 
@@ -10,7 +10,7 @@
 
 > Меню мода в игре пока на английском. Поэтому названия настроек здесь тоже на английском, как вы видите их в игре.
 
-**[⬇ Скачать](https://github.com/xuzxultue/Surfnida/releases)** · **[▶ Видео](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Сообщить об ошибке](https://github.com/xuzxultue/Surfnida/issues/new/choose)**
+**[⬇ Скачать](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Видео](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Сообщить об ошибке](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## Что умеет мод
 
@@ -45,15 +45,15 @@
 ## Установка
 
 1. Закройте игру и её лаунчер.
-2. **[Скачайте установщик](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** и распакуйте его целиком. Он маленький и всегда берёт самую новую версию.
-3. Запустите **`Install.cmd`** и нажмите **Install**.
+2. **[Скачайте установщик](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** и распакуйте его целиком. Он маленький и всегда берёт самую новую версию.
+3. Запустите **`Surfnida`** и нажмите **Install**.
 
 ![](docs/installer.png)
 
 > Windows может показать «Система Windows защитила ваш компьютер», потому что это маленький бесплатный мод без платной подписи. Нажмите **Подробнее**, затем **Выполнить в любом случае**. Всё, что делает установщик, можно прочитать в папке `setup`.
 
-**Обновить:** запустите `Install.cmd` ещё раз. Настройки и журнал останутся.<br>
-**Удалить:** запустите `Install.cmd` и нажмите **Uninstall**. Всё станет как раньше.
+**Обновить:** запустите `Surfnida` ещё раз. Настройки и журнал останутся.<br>
+**Удалить:** запустите `Surfnida` и нажмите **Uninstall**. Всё станет как раньше.
 
 ## Как кататься
 
@@ -72,7 +72,7 @@
 
 ## Нашли ошибку?
 
-Запустите `Install.cmd` и нажмите **Report a bug**: на рабочем столе появится небольшой текстовый файл без вашего имени в Windows. Приложите его к **[форме](https://github.com/xuzxultue/Surfnida/issues/new/choose)**, можно с картинкой или видео.
+Запустите `Surfnida` и нажмите **Report a bug**: на рабочем столе появится небольшой текстовый файл без вашего имени в Windows. Приложите его к **[форме](https://github.com/xuzxultue/Surfnida/issues/new/choose)**, можно с картинкой или видео.
 
 ## Делиться и снимать
 

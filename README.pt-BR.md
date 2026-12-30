@@ -1,6 +1,6 @@
 <h1 align="center"><img src="docs/icon.png" width="96" alt=""><br>Surfnida</h1>
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <b>Português (BR)</b> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <a href="README.zh-CN.md">简体中文</a></p>
-<p align="center"><b>Surfe de verdade para GTA VI no PC.</b><br>Feito por <b>xultue</b> (<b>xuzxultue</b> aqui no GitHub). O único repositório oficial é <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Me siga: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.85 · grátis · um jogador</p>
+<p align="center"><b>Surfe de verdade para GTA VI no PC.</b><br>Feito por <b>xultue</b> (<b>xuzxultue</b> aqui no GitHub). O único repositório oficial é <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>Me siga: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.86 · grátis · um jogador</p>
 
 [![Veja o vídeo: Surfnida, surfe de verdade no GTA VI](docs/video.jpg)](https://www.youtube.com/watch?v=dYBGMFqhDuA)
 
@@ -10,7 +10,7 @@ Reme para o fundo, pegue uma onda de verdade, fique em pé e surfe até a praia.
 
 > Os menus do mod dentro do jogo por enquanto estão em inglês. Por isso os nomes dos ajustes aparecem aqui em inglês, como você os vê no jogo.
 
-**[⬇ Baixar](https://github.com/xuzxultue/Surfnida/releases)** · **[▶ Vídeo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Relatar um erro](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · [Como surfar](#como-surfar)
+**[⬇ Baixar](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Vídeo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Relatar um erro](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)** · [Como surfar](#como-surfar)
 
 ## Bora surfar
 
@@ -82,17 +82,16 @@ Lá o VISE vem com o launcher, mas desligado. Faça isto uma única vez, antes d
 ## Instalar
 
 1. Feche o jogo e o launcher.
-2. **[Baixe o instalador](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** e extraia tudo. Ele é pequeno e sempre baixa a versão mais nova desta página.
-3. Abra o **`Install.cmd`**. Ele encontra o seu port, o VISE e os arquivos do seu jogo. Tem mais de um port? Ele pergunta qual.
+2. **[Baixe o instalador](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** e extraia tudo. Ele é pequeno e sempre baixa a versão mais nova desta página.
+3. Abra o **`Surfnida`**. Ele encontra o seu port, o VISE e os arquivos do seu jogo. Tem mais de um port? Ele pergunta qual.
 4. Aperte **Install**. Agora abra o jogo e [bora surfar](#bora-surfar).
 
 ![O instalador](docs/installer.png)
 
 > O Windows pode dizer "O Windows protegeu o computador", porque este é um mod pequeno e grátis, sem assinatura paga. Clique em **Mais informações** e depois em **Executar assim mesmo**. Tudo o que o instalador faz pode ser lido na pasta `setup`.
 
-**Atualizar:** abra o `Install.cmd` de novo. Ele vê que há uma versão nova e baixa. Seus ajustes e seu diário ficam.<br>
-**Esse PC não tem internet?** Pegue o zip grande em **[Releases](https://github.com/xuzxultue/Surfnida/releases)**, está tudo dentro dele.<br>
-**Remover:** abra o `Install.cmd` e aperte **Uninstall**. Tudo volta a ser como era.
+**Atualizar:** abra o `Surfnida` de novo. Ele vê que há uma versão nova e baixa. Seus ajustes e seu diário ficam.<br>
+**Remover:** abra o `Surfnida` e aperte **Uninstall**. Tudo volta a ser como era.
 
 ## Como surfar
 
@@ -127,7 +126,7 @@ O menu tem uma página com imagens de cada movimento.
 
 Conte para a gente, a beta é para isso.
 
-1. Abra o `Install.cmd` e aperte **Report a bug**. Ele salva na área de trabalho um pequeno arquivo de texto com as suas versões e as últimas linhas do registro. O seu nome do Windows é retirado.
+1. Abra o `Surfnida` e aperte **Report a bug**. Ele salva na área de trabalho um pequeno arquivo de texto com as suas versões e as últimas linhas do registro. O seu nome do Windows é retirado.
 2. O **[formulário](https://github.com/xuzxultue/Surfnida/issues/new/choose)** se abre. Diga o que aconteceu e coloque uma imagem ou um vídeo, se tiver.
 
 Você precisa de uma conta grátis no GitHub. Ideias também são bem-vindas.

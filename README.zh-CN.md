@@ -1,6 +1,6 @@
 <h1 align="center"><img src="docs/icon.png" width="96" alt=""><br>Surfnida</h1>
 <p align="center"><a href="README.md">English</a> · <a href="README.es.md">Español</a> · <a href="README.pt-BR.md">Português (BR)</a> · <a href="README.fr.md">Français</a> · <a href="README.de.md">Deutsch</a> · <a href="README.ru.md">Русский</a> · <b>简体中文</b></p>
-<p align="center"><b>GTA VI PC 版的真实冲浪模组。</b><br>作者：<b>xultue</b>（GitHub 用户名 <b>xuzxultue</b>）。唯一官方仓库： <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>关注我: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.85 · 免费 · 单人游戏</p>
+<p align="center"><b>GTA VI PC 版的真实冲浪模组。</b><br>作者：<b>xultue</b>（GitHub 用户名 <b>xuzxultue</b>）。唯一官方仓库： <a href="https://github.com/xuzxultue/Surfnida">github.com/xuzxultue/Surfnida</a><br>关注我: <a href="https://www.youtube.com/@xultue">YouTube</a> · <a href="https://www.tiktok.com/@xultue">TikTok</a> · <a href="https://x.com/xultue">X</a> · <a href="https://discord.gg/v3284CKweK">Discord</a><br>Beta 0.86 · 免费 · 单人游戏</p>
 
 [![Surfnida](docs/video.jpg)](https://www.youtube.com/watch?v=dYBGMFqhDuA)
 
@@ -10,7 +10,7 @@
 
 > 游戏内的模组菜单目前是英文，所以这里的设置名称也保留英文，和你在游戏里看到的一样。
 
-**[⬇ 下载](https://github.com/xuzxultue/Surfnida/releases)** · **[▶ 视频](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[报告错误](https://github.com/xuzxultue/Surfnida/issues/new/choose)**
+**[⬇ 下载](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ 视频](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[报告错误](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## 功能
 
@@ -45,15 +45,15 @@
 ## 安装
 
 1. 关闭游戏和启动器。
-2. **[下载安装程序](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** 并完整解压。它很小，总是自动获取最新版本。
-3. 运行 **`Install.cmd`**，然后点击 **Install**。
+2. **[下载安装程序](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** 并完整解压。它很小，总是自动获取最新版本。
+3. 运行 **`Surfnida`**，然后点击 **Install**。
 
 ![](docs/installer.png)
 
 > Windows 可能会显示“Windows 已保护你的电脑”，因为这是一个没有付费签名的免费小模组。点击**更多信息**，再点击**仍要运行**。安装程序做的所有事情都可以在 `setup` 文件夹里查看。
 
-**更新：** 再次运行 `Install.cmd`。你的设置和日志会保留。<br>
-**卸载：** 运行 `Install.cmd` 并点击 **Uninstall**，一切恢复原样。
+**更新：** 再次运行 `Surfnida`。你的设置和日志会保留。<br>
+**卸载：** 运行 `Surfnida` 并点击 **Uninstall**，一切恢复原样。
 
 ## 怎么冲浪
 
@@ -72,7 +72,7 @@
 
 ## 发现错误？
 
-运行 `Install.cmd` 并点击 **Report a bug**：桌面上会生成一个小文本文件，其中不含你的 Windows 用户名。请把它附在 **[表单](https://github.com/xuzxultue/Surfnida/issues/new/choose)** 里，最好再加上图片或视频。
+运行 `Surfnida` 并点击 **Report a bug**：桌面上会生成一个小文本文件，其中不含你的 Windows 用户名。请把它附在 **[表单](https://github.com/xuzxultue/Surfnida/issues/new/choose)** 里，最好再加上图片或视频。
 
 ## 分享与录制
 
