@@ -10,7 +10,7 @@ Rame vers le large, attrape une vraie vague qui casse, mets-toi debout et surfe 
 
 > Dans le jeu, les menus du mod sont pour l'instant en anglais. Les noms des réglages sont donc écrits ici en anglais, comme tu les vois dans le jeu.
 
-**[⬇ Télécharger](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** · **[▶ Vidéo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Signaler un bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
+**[⬇ Télécharger](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Vidéo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Signaler un bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## Ce que fait le mod
 
@@ -45,7 +45,7 @@ Fait pour tous les ports Windows qui utilisent VISE. Ça marche sur **VODKA, lar
 ## Installer
 
 1. Ferme le jeu et son launcher.
-2. **[Télécharge l'installateur](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** et décompresse-le en entier. Il est petit et prend toujours la version la plus récente.
+2. **[Télécharge l'installateur](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** et décompresse-le en entier. Il est petit et prend toujours la version la plus récente.
 3. Lance **`Surfnida`** et appuie sur **Install**.
 
 ![](docs/installer.png)

@@ -8,7 +8,7 @@ Paddle out, catch a real breaking wave, stand up and ride it all the way to the 
 
 > **This is a beta, so there may be bugs and glitches.** If something looks wrong, please [send it in](https://github.com/xuzxultue/Surfnida/issues/new/choose) so we can fix it. For faster updates and early features, join the [Discord](https://discord.gg/v3284CKweK).
 
-**[⬇ Download](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Report a bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)** · [How to surf](#how-to-surf)
+**[⬇ Download](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Report a bug](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)** · [How to surf](#how-to-surf)
 
 ## 🏄 Go surfing
 
@@ -81,7 +81,7 @@ VISE comes with its launcher there, but starts switched off. Do this once, befor
 ## Install
 
 1. Close the game and its launcher.
-2. **[Download Surfnida](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** and unpack all of it. You only need it once: it always gets the newest version by itself.
+2. **[Download Surfnida](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** and unpack all of it. You only need it once: it always gets the newest version by itself.
 3. Start **`Surfnida`**. It finds your port, VISE and your game files. More than one port? It asks which one.
 4. Press **Install**. Now start the game and [go surfing](#-go-surfing).
 

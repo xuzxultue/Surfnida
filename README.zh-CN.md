@@ -10,7 +10,7 @@
 
 > 游戏内的模组菜单目前是英文，所以这里的设置名称也保留英文，和你在游戏里看到的一样。
 
-**[⬇ 下载](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** · **[▶ 视频](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[报告错误](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
+**[⬇ 下载](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ 视频](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[报告错误](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## 功能
 
@@ -45,7 +45,7 @@
 ## 安装
 
 1. 关闭游戏和启动器。
-2. **[下载安装程序](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** 并完整解压。它很小，总是自动获取最新版本。
+2. **[下载安装程序](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** 并完整解压。它很小，总是自动获取最新版本。
 3. 运行 **`Surfnida`**，然后点击 **Install**。
 
 ![](docs/installer.png)

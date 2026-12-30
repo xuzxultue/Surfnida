@@ -10,7 +10,7 @@
 
 > Меню мода в игре пока на английском. Поэтому названия настроек здесь тоже на английском, как вы видите их в игре.
 
-**[⬇ Скачать](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** · **[▶ Видео](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Сообщить об ошибке](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
+**[⬇ Скачать](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Видео](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Сообщить об ошибке](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## Что умеет мод
 
@@ -45,7 +45,7 @@
 ## Установка
 
 1. Закройте игру и её лаунчер.
-2. **[Скачайте установщик](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** и распакуйте его целиком. Он маленький и всегда берёт самую новую версию.
+2. **[Скачайте установщик](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** и распакуйте его целиком. Он маленький и всегда берёт самую новую версию.
 3. Запустите **`Surfnida`** и нажмите **Install**.
 
 ![](docs/installer.png)

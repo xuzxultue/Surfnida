@@ -10,7 +10,7 @@ Rema mar adentro, coge una ola de verdad, ponte de pie y surfea hasta la playa.
 
 > Los menús del mod dentro del juego están por ahora en inglés. Por eso los nombres de los ajustes aparecen aquí en inglés, tal como los ves en el juego.
 
-**[⬇ Descargar](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** · **[▶ Vídeo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Informar de un error](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)** · [Cómo surfear](#cómo-surfear)
+**[⬇ Descargar](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Vídeo](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Informar de un error](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)** · [Cómo surfear](#cómo-surfear)
 
 ## A surfear
 
@@ -82,7 +82,7 @@ Ahí VISE viene con el launcher, pero apagado. Haz esto una sola vez, antes de i
 ## Instalar
 
 1. Cierra el juego y su launcher.
-2. **[Descarga el instalador](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** y descomprímelo entero. Es pequeño y siempre baja la versión más nueva de esta página.
+2. **[Descarga el instalador](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** y descomprímelo entero. Es pequeño y siempre baja la versión más nueva de esta página.
 3. Abre **`Surfnida`**. Encuentra tu port, VISE y los archivos de tu juego. ¿Tienes más de un port? Te pregunta cuál.
 4. Pulsa **Install**. Ahora abre el juego y [a surfear](#a-surfear).
 
