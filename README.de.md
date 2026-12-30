@@ -10,7 +10,7 @@ Paddel raus, nimm eine echte brechende Welle, steh auf und reite sie bis zum Str
 
 > Die Menüs der Mod im Spiel sind im Moment auf Englisch. Die Namen der Einstellungen stehen deshalb auch hier auf Englisch, so wie du sie im Spiel siehst.
 
-**[⬇ Herunterladen](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Fehler melden](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
+**[⬇ Herunterladen](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** · **[▶ Video](https://www.youtube.com/watch?v=dYBGMFqhDuA)** · **[Fehler melden](https://github.com/xuzxultue/Surfnida/issues/new/choose)** · **[☕ Ko-fi](https://ko-fi.com/xultue)**
 
 ## Was die Mod kann
 
@@ -45,7 +45,7 @@ Gemacht für jeden Windows-Port mit VISE. Läuft auf **VODKA, larp-more-better, 
 ## Installieren
 
 1. Schließ das Spiel und seinen Launcher.
-2. **[Lade den Installer herunter](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida.zip)** und entpack alles. Er ist klein und holt immer die neueste Version.
+2. **[Lade den Installer herunter](https://github.com/xuzxultue/Surfnida/releases/latest/download/Surfnida-Installer.zip)** und entpack alles. Er ist klein und holt immer die neueste Version.
 3. Starte **`Surfnida`** und drück auf **Install**.
 
 ![](docs/installer.png)
